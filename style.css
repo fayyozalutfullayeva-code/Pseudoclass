@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: #fff;
+}
+.header {
+    height: 65px;
+    padding: 0 40px;
+    background: #cfcaca;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    font-weight: bold;
+    width: 22%;
+    margin-right: -700px;
+}
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+.menu a:hover {
+    color: red;
+}
+.menu a:active {
+    color: blue;
+}
+.menu a:focus {
+    outline: 2px solid red;
+}
+.more {
+    padding: 6px 16px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+.more:hover{
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+.title-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    margin-bottom: 40px;
+}
+.title-box h1 {
+    background: #e0cfcf;
+    padding: 25px 80px;
+    border-radius: 40px;
+    color: #8b2c2c;
+    transition: 0.4s;
+    position: relative;
+}
+.title-box h1:hover {
+    background: red;
+    color: white;
+    cursor: pointer;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+.card {
+    width: 280px;
+    background: #e5e5e5;
+    border-radius: 25px;
+    overflow: hidden;
+    text-align: center;
+}
+.card-top {
+    padding: 30px;
+    color: white;
+}
+.card-top img {
+    width: 70px;
+    margin-bottom: 10px;
+}
+.green {
+    background: #4fc08d;
+}
+.blue {
+    background: #1e90ff;
+}
+.gradient {
+    background: linear-gradient(45deg, #3f51b5, #2196f3);
+}
+.card-body {
+    padding: 20px;
+}
+.card-body h2 {
+    margin-bottom: 15px;
+}
+.card-body p {
+    font-size: 14px;
+    line-height: 1.4;
+}
+.card-body button {
+    margin-top: 20px;
+    padding: 8px 30px;
+    border-radius: 20px;
+    border: 1px solid #555;
+    background: #999;
+    color: white;
+    cursor: pointer;
+}
+.card-body button:hover {
+    background: red;
+    border: #68dcc3 solid 5px;
+}
+.card::after {
+    content: "";
+    width: 50px;
+    height: 4px;
+    background: #888;
+    display: block;
+    margin: 10px auto;
+}
+.card:nth-child(1):hover { 
+    background: blue;   
+    color: white;
+    transition: 0.4s;
+}   
+.logo img {
+    height: 150px;      
+    
+}
